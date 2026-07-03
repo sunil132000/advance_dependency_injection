@@ -1,0 +1,16 @@
+package com.example.advance_injection_demo.service;
+
+import org.springframework.beans.factory.ObjectProvider;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component
+public class SingletonServiceWithObjectFactory {
+
+    @Autowired
+    private ObjectProvider<PrototypeBean> provider;
+
+    public void serve(){
+        System.out.println(provider.getObject());
+    }
+}
