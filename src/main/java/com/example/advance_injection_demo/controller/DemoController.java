@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class DemoController {
 
     @Autowired
-    private SingletonServiceWithObjectFactory singletonService;
+    private SingletonService singletonService;
 
     @GetMapping("/lookup-test")
     public String test(){
